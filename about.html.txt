@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chi siamo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo">🌐 Il mio sito</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">Chi siamo</a>
+      <a href="contact.html">Contatti</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Chi siamo</h1>
+    <p>Siamo un team appassionato di tecnologia, design e creatività 🚀</p>
+    <p>Il nostro obiettivo è condividere idee e progetti utili a tutti.</p>
+  </main>
+
+  <footer>
+    <p>© 2025 - Il mio sito</p>
+  </footer>
+</body>
+</html>

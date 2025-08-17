@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contatti</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo">🌐 Il mio sito</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">Chi siamo</a>
+      <a href="contact.html">Contatti</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Contattaci</h1>
+    <p>Hai domande o idee? Scrivici a:</p>
+    <p><a href="mailto:info@miosito.com" class="button">info@miosito.com</a></p>
+  </main>
+
+  <footer>
+    <p>© 2025 - Il mio sito</p>
+  </footer>
+</body>
+</html>
